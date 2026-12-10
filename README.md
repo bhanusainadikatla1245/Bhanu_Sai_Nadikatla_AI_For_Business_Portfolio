@@ -18,7 +18,7 @@ These projects helped me understand how machine learning techniques can address 
 
 ## AI Statement<br>
 
-I used Generative AI to assist with drafting and organizing this portfolio README. It provided suggestions for presenting machine learning concepts and structuring the reflection sections. During the individual projects, I used Generative AI for [describe your actual use of AI during the projects]. I reviewed AI-generated suggestions through [describe your actual verification process]. I recognize the importance of responsible AI usage, accurate disclosure, independent learning, and compliance with academic integrity guidelines.<br>
+I used Generative AI to help me draft and organize my portfolio README. It also helped me understand machine learning concepts, improve my project presentation, and structure my reflections. During individual projects, I used AI to clarify doubts, explore ideas, understand code, and improve my solutions. I carefully reviewed the suggestions, checked their accuracy, and made changes based on my own understanding. I believe in using AI responsibly while maintaining academic honesty, independent learning, and originality in my work.<br>
 
 ## Projects Completed in This Course<br>
 
